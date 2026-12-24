@@ -18,7 +18,7 @@ let package = Package(
         // Dependencies declare other packages that this package depends on.
         .package(
             url: "https://github.com/blueseasx/BlueSeaSDK-Swift-Package.git",
-            exact: "1.9.1"
+            exact: "1.10.1"
         ),
         .package(
             url: "https://github.com/ironsource-mobile/Unity-Mediation-iAds-Swift-Package.git",
@@ -38,8 +38,8 @@ let package = Package(
             ),
             .binaryTarget(
                 name: "BlueSeaIronSourceAdapter",
-                url: "https://sdk.cdn.blueseasx.com/ios/V1.9.1/2026101000/adapter-V1.9.1.0/BlueSeaISAdapter.xcframework.zip",
-                checksum: "e4bb583b4a543ddde9c9075b2ce703bbe0bfc64fd93a40b0239ae5aa1246e1d6"
+                url: "https://sdk.cdn.blueseasx.com/ios/V1.10.1/adapter-V1.10.1.0/BlueSeaISAdapter.xcframework.zip",
+                checksum: "c55ed8cf70dd02a95395ccb7ac99b943bac8cf114f59b6f20eeec787258368bf"
             ),
         ]
 )

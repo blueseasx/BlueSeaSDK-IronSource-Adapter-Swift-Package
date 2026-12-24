@@ -11,7 +11,7 @@ The BlueSea iOS Adapter for IronSource Mediation, distributed via Swift Package 
    ```
    https://github.com/blueseasx/BlueSeaSDK-IronSource-Adapter-Swift-Package
    ```
-3. Select **Exact Version** and enter the encoded version (e.g. `1090100.0.0` for adapter version `1.9.1.0`).
+3. Select **Exact Version** and enter the encoded version (e.g. `1100100.0.0` for adapter version `1.10.1.0`).
 4. Add the `BlueSeaIronSourceAdapter` product to your app target.
 5. Enable the `-ObjC` flag in Xcode: click on your project settings, go to **Build Settings**, search for **Other Linker Flags** and add `-ObjC`.
 
@@ -21,7 +21,7 @@ The BlueSea iOS Adapter for IronSource Mediation, distributed via Swift Package 
 dependencies: [
     .package(
         url: "https://github.com/blueseasx/BlueSeaSDK-IronSource-Adapter-Swift-Package.git",
-        exact: "1090100.0.0"
+        exact: "1100100.0.0"
     )
 ]
 ```
